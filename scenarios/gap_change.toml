@@ -1,0 +1,12 @@
+name = "gap_change"
+description = "Three lanes. The ego lane is slow; the other lanes are dense, so lane changes need a real gap."
+lanes = 3
+duration = 40
+ego_lane = 1
+ego_speed = 22
+ego_cruise = 30
+traffic = [
+  { speed = [24, 28], gap = [15, 35] },
+  { speed = [17, 20], gap = [30, 60] },
+  { speed = [23, 27], gap = [15, 35] },
+]

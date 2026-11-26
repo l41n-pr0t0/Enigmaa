@@ -1,0 +1,12 @@
+name = "cluster"
+description = "Three lanes spawned far denser than the IDM equilibrium, so the traffic collapses into a stop-and-go jam."
+lanes = 3
+duration = 40
+ego_lane = 1
+ego_speed = 24
+ego_cruise = 30
+traffic = [
+  { speed = [22, 29], gap = [8, 22] },
+  { speed = [20, 27], gap = [8, 22] },
+  { speed = [20, 27], gap = [8, 22] },
+]

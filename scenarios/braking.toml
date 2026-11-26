@@ -1,0 +1,13 @@
+name = "braking"
+description = "Three lanes. The car 30 m ahead brakes hard to a stop at t = 4 s; neighbouring lanes are busy."
+lanes = 3
+duration = 40
+ego_lane = 1
+ego_speed = 25
+ego_cruise = 28
+traffic = [
+  { speed = [24, 28], gap = [18, 40] },
+  { speed = [24, 27], gap = [40, 80] },
+  { speed = [22, 26], gap = [18, 40] },
+]
+lead = { gap = 30, speed = 25, brake_at = 4.0, brake_decel = 7.0 }

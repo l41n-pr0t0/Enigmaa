@@ -1,0 +1,13 @@
+name = "oncoming"
+description = "Two-way road. A slow car ahead can only be passed in the oncoming lane, between oncoming cars."
+lanes = 2
+oncoming_lanes = 1
+duration = 40
+ego_lane = 1
+ego_speed = 20
+ego_cruise = 25
+traffic = [
+  { speed = [20, 25], gap = [80, 220] },
+  { speed = [13, 16], gap = [60, 120] },
+]
+lead = { gap = 30, speed = 14 }

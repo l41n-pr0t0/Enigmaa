@@ -1,0 +1,8 @@
+/target/
+HighwayEnv/build/
+HighwayEnv/dist/
+HighwayEnv/*.egg-info/
+HighwayEnv/training.lock
+HighwayEnv/*.npz
+*.npz
+__pycache__/

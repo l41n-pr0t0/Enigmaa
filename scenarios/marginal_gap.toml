@@ -1,0 +1,12 @@
+name = "marginal_gap"
+description = "Two lanes. A slow lead car ahead and a left lane whose gaps are only just big enough."
+lanes = 2
+duration = 40
+ego_lane = 1
+ego_speed = 22
+ego_cruise = 30
+traffic = [
+  { speed = [25, 28], gap = [12, 28] },
+  { speed = [15, 18], gap = [40, 80] },
+]
+lead = { gap = 25, speed = 15 }

@@ -1,0 +1,25 @@
+[package]
+name = "enigmaa"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Highway driving agent: IDM/MOBIL traffic simulator, learned trajectory predictor, MPC planner and TTC safety shield"
+publish = false
+
+[dependencies]
+anyhow = "1"
+candle-core = "0.9"
+candle-nn = "0.9"
+clap = { version = "4.5", features = ["derive"] }
+gif = "0.13"
+rand = "0.9"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+[profile.release]
+debug = 1
+
+[profile.dev]
+opt-level = 1

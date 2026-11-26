@@ -1,0 +1,11 @@
+name = "overtake"
+description = "Two lanes. The ego lane is full of slow cars; the left lane is faster with usable gaps."
+lanes = 2
+duration = 40
+ego_lane = 1
+ego_speed = 25
+ego_cruise = 30
+traffic = [
+  { speed = [26, 30], gap = [35, 80] },
+  { speed = [17, 21], gap = [30, 70] },
+]
